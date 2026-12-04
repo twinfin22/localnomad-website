@@ -289,7 +289,7 @@
       "id": "step-4",
       "step": 4,
       "title": "Enter Korea and Register for ARC",
-      "description": "After receiving your D-10 visa, enter Korea. New arrivals must register for an Alien Registration Card (ARC) within 90 days of entry. The 14-day deadline applies to reporting a change of address — not ARC registration. For in-country status changes, ARC is updated during the status change process.",
+      "description": "After receiving your D-10 visa, enter Korea. New arrivals must register for an Alien Registration Card (ARC) within 90 days of entry. If you move after registering as a foreign resident, report your new address within 15 days of moving. For in-country status changes, ARC is updated during the status change process.",
       "duration": "2-3 weeks for ARC issuance",
       "tips": [
         "Book ARC appointment on HiKorea in advance",
@@ -362,7 +362,7 @@
     {
       "id": "arc-registration",
       "title": "Alien Registration Card (ARC)",
-      "deadline": "Within 90 days of entry for new arrivals. 14 days = deadline to report a change of address (not ARC registration). For in-country status changes, ARC is updated during the process.",
+      "deadline": "Within 90 days of entry for new arrivals. Once registered, report any change of address within 15 days of moving. For in-country status changes, ARC is updated during the process.",
       "description": "Visit your local immigration office to apply for ARC. Required for banking, phone contracts, health insurance enrollment, and most official services.",
       "tips": [
         "Book appointment via HiKorea (hikorea.go.kr)",
