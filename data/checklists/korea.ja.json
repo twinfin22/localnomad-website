@@ -12,31 +12,30 @@
       "items": [
         {
           "id": "visa-decision",
-          "label": "入国方法を決める：B-2ビザなし入国 or F-1-Dデジタルノマドビザ",
-          "description": "B-2ビザなし入国は100か国以上が対象で（immigration.go.kr）、最長90日間滞在できます。F-1-Dは最長2年間滞在できますが、年収₩88M以上（約$64K）の証明が必要です（1人あたりGNIの2倍、韓国銀行基準。申請前に最新額をご確認ください）。出発の2〜4週間前に最寄りの韓国大使館で申請してください。",
+          "label": "韓国への入国方法を確認する",
+          "description": "ビザなしで入国する場合は、パスポートの国・地域に応じた滞在可能日数とK-ETAの要否を確認してください。長期のリモートワークを予定している場合は、F-1-Dワーケーションビザの対象か確認しましょう。",
           "category": "document",
           "required": true,
-          "visaTier": ["tourist"],
-          "tips": [
-            "対象国のビザなし渡航者は90日間が自動付与されます——申請不要です。",
-            "一部の国籍にはK-ETAが必要な場合があります——出発前に公式K-ETAサイトで確認してください。"
+          "visaTier": [
+            "tourist"
           ],
           "link": "/en/blog/comparisons/korea-f1d-workation-visa-do-you-need-it-2026",
           "linkLabel": "韓国F-1-Dビザ：本当に必要？"
         },
         {
           "id": "visa-decision-longterm",
-          "label": "長期ビザを申請する（F-1-D、D-10、またはH-1）",
-          "description": "長期ビザは出発前に最寄りの韓国大使館または領事館で申請が必要です。F-1-Dは年収₩88M以上の証明が必要です（1人あたりGNIの2倍。最新基準は大使館でご確認ください）。D-10は求職者の資格要件があります。出発予定日の2〜4週間前に申請してください。",
+          "label": "長期ビザの申請条件を確認する（F-1-D、D-10、H-1）",
+          "description": "お住まいの地域を管轄する韓国大使館・領事館で、申請資格、必要書類、審査期間を確認してください。",
           "category": "document",
           "required": true,
-          "visaTier": ["long-term"],
+          "visaTier": [
+            "long-term"
+          ],
           "tips": [
-            "F-1-D申請者：ビザが下りるまで払い戻し不可のフライトは予約しないこと。審査には2〜4週間かかります。",
-            "D-10（求職）ビザには、トップ大学の学位または1年以上の実務経験が必要です。"
+            "F-1-Dの滞在期間は初回1年で、延長により最長3年です。所得要件は年齢、滞在先、家族の同行有無によって異なります。"
           ],
           "link": "/en/blog/guides/korea-f1d-workation-visa-2026",
-          "linkLabel": "韓国F-1-Dワーケーション：2年間ビザガイド"
+          "linkLabel": "韓国F-1-Dワーケーションビザガイド"
         },
         {
           "id": "visa-decision-resident",
@@ -53,19 +52,34 @@
         },
         {
           "id": "k-eta-check",
-          "label": "K-ETA要件を確認する（ビザなし渡航者）",
-          "description": "B-2ビザなし渡航者の一部はK-ETAが必要な場合があります。出発前に現在の対象国リストを確認してください。",
+          "label": "K-ETAが必要か確認する",
+          "description": "ビザなしで入国する場合は、お持ちのパスポートでK-ETAが必要か、出発前に確認してください。",
           "category": "document",
-          "required": false,
-          "visaTier": ["tourist"],
-          "link": "https://www.k-eta.go.kr/",
-          "linkLabel": "K-ETA公式サイト",
-          "tips": [
-            "米国・英国・カナダ・オーストラリア・日本・EU国籍は2026年12月31日までK-ETA免除（mofa.go.kr）。毎年見直しあり。"
+          "required": true,
+          "visaTier": [
+            "tourist"
           ],
-          "warnings": [
-            "要件は変わることがあります——毎回の渡航前に公式K-ETAサイトで確認してください。一度調べただけで安心しないこと。"
+          "link": "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884",
+          "linkLabel": "K-ETA暫定免除の公式案内",
+          "tips": [
+            "現在、暫定免除の対象となっている国・地域は、2027年12月31日（韓国時間）まで免除が延長されます。"
           ]
+        },
+        {
+          "id": "e-arrival-card",
+          "label": "電子入国申告書が必要か確認する",
+          "description": "ビザで初めて入国する方やK-ETA免除で入国する方は、公式サイトで提出対象か確認してください。有効なK-ETAで入国する方や、有効な韓国の在留カードをお持ちの方は提出不要です。",
+          "category": "document",
+          "required": true,
+          "visaTier": [
+            "tourist",
+            "long-term"
+          ],
+          "tips": [
+            "提出が必要な場合は、韓国時間の到着日・前日・前々日のいずれかに、入国審査前までに無料で提出できます。"
+          ],
+          "link": "https://e-arrivalcard.go.kr/portal/main/index.do?locale=JP",
+          "linkLabel": "電子入国申告の公式サイト"
         },
         {
           "id": "download-apps-tourist",

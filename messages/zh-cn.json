@@ -518,6 +518,8 @@
     "disclaimer": "基于已公布的要求。签证规则、费用和程序可能变更。请向最近的大使馆或领事馆核实最新信息。不构成法律或移民建议。",
     "selectTier": "选择签证类型",
     "tierTourist": "旅游",
+    "koreaTouristVisaNames": "免签入境或短期签证",
+    "koreaTouristDescription": "确认K-ETA和入境申报要求",
     "tierLongTerm": "长期居留",
     "tierResident": "居民",
     "tierItemCount": "{count}个项目",

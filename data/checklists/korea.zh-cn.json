@@ -12,31 +12,30 @@
       "items": [
         {
           "id": "visa-decision",
-          "label": "确定入境方式：B-2免签入境或F-1-D数字游民签证",
-          "description": "B-2免签覆盖100个以上国家（immigration.go.kr），最长可停留90天。F-1-D（数字游民签证）最长可住2年，但需要证明年收入₩88M以上（约$64K）（人均GNI的2倍，韩国银行标准。申请前请确认最新金额）。请在出发前2至4周前往最近的韩国大使馆申请。",
+          "label": "确认入境方式",
+          "description": "如计划免签入境，请按护照签发国家或地区确认可停留天数及是否需要K-ETA。如计划在韩国较长期远程办公，请先确认是否符合F-1-D数字游民签证的条件。",
           "category": "document",
           "required": true,
-          "visaTier": ["tourist"],
-          "tips": [
-            "符合条件国家的免签旅客可自动获得90天停留期——无需提前申请。",
-            "部分国籍可能需要K-ETA——出发前请在K-ETA官网核实。"
+          "visaTier": [
+            "tourist"
           ],
           "link": "/en/blog/comparisons/korea-f1d-workation-visa-do-you-need-it-2026",
           "linkLabel": "韩国F-1-D签证：你真的需要吗？"
         },
         {
           "id": "visa-decision-longterm",
-          "label": "申请长期签证（F-1-D、D-10或H-1）",
-          "description": "长期签证需要在出发前前往最近的韩国大使馆或领事馆申请。F-1-D需要年收入₩88M以上的证明（人均GNI的2倍，请向大使馆确认最新标准）。D-10需满足求职者资格要求。请在计划出发日期前2至4周申请。",
+          "label": "确认长期签证申请条件（F-1-D、D-10或H-1）",
+          "description": "请向居住地所属领区的韩国使领馆确认申请资格、所需材料和办理时间。",
           "category": "document",
           "required": true,
-          "visaTier": ["long-term"],
+          "visaTier": [
+            "long-term"
+          ],
           "tips": [
-            "F-1-D申请人：签证批准前请勿购买不可退款的机票。审理周期为2至4周。",
-            "D-10（求职）签证需要顶尖大学学历或至少1年工作经验。"
+            "F-1-D首次获准停留一年，续签后累计最长三年。收入门槛取决于年龄、居住地区以及是否有家属同行。"
           ],
           "link": "/en/blog/guides/korea-f1d-workation-visa-2026",
-          "linkLabel": "韩国F-1-D工作假期：两年签证完全指南"
+          "linkLabel": "韩国F-1-D数字游民签证指南"
         },
         {
           "id": "visa-decision-resident",
@@ -53,19 +52,34 @@
         },
         {
           "id": "k-eta-check",
-          "label": "确认K-ETA要求（免签旅客）",
-          "description": "部分国家的B-2免签旅客可能需要申请K-ETA。出发前请查看最新的适用国家列表。",
+          "label": "确认是否需要K-ETA",
+          "description": "如果你计划免签入境，请在出发前按所持护照确认是否需要办理K-ETA。",
           "category": "document",
-          "required": false,
-          "visaTier": ["tourist"],
-          "link": "https://www.k-eta.go.kr/",
-          "linkLabel": "K-ETA官方网站",
-          "tips": [
-            "美国、英国、加拿大、澳大利亚、日本及欧盟国民在2026年12月31日前免除K-ETA（mofa.go.kr）。该豁免每年重新审核。"
+          "required": true,
+          "visaTier": [
+            "tourist"
           ],
-          "warnings": [
-            "要求随时可能变化——每次出行前都要在K-ETA官网核实，不要只查一次就放心。"
+          "link": "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884",
+          "linkLabel": "K-ETA临时豁免官方公告",
+          "tips": [
+            "原本适用临时豁免的国家和地区，豁免期延长至2027年12月31日（韩国时间）。"
           ]
+        },
+        {
+          "id": "e-arrival-card",
+          "label": "确认是否需要提交电子入境申报单",
+          "description": "首次持签证入境或使用K-ETA豁免时，请查看官方指南。持有效K-ETA入境或持有效韩国居留证件的旅客无需提交。",
+          "category": "document",
+          "required": true,
+          "visaTier": [
+            "tourist",
+            "long-term"
+          ],
+          "tips": [
+            "如需申报，可按韩国时间在抵达当天或之前两个日历日内，于通过入境审查前免费提交。"
+          ],
+          "link": "https://e-arrivalcard.go.kr/portal/guide/eacTargetGuide.do?locale=CH",
+          "linkLabel": "电子入境申报对象官方指南"
         },
         {
           "id": "download-apps-tourist",

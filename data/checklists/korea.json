@@ -12,31 +12,30 @@
       "items": [
         {
           "id": "visa-decision",
-          "label": "Choose your entry path: B-2 visa-free or F-1-D Digital Nomad Visa",
-          "description": "B-2 visa-free covers 100+ countries for up to 90 days (immigration.go.kr). F-1-D gives up to 2 years but requires ₩88M+ (~$64K) annual income proof (2× GNI per capita, Bank of Korea — check current figure before applying). Apply at your nearest Korean embassy 2–4 weeks before departure.",
+          "label": "Check how you can enter Korea",
+          "description": "If you plan to visit without a visa, check the permitted stay and K-ETA rules for your passport. For a longer stay working remotely, check whether you qualify for the F-1-D Workation Visa.",
           "category": "document",
           "required": true,
-          "visaTier": ["tourist"],
-          "tips": [
-            "Visa-free travelers from eligible countries get 90 days automatically — no application needed.",
-            "K-ETA may be required for some nationalities — check the official K-ETA site before departure."
+          "visaTier": [
+            "tourist"
           ],
           "link": "/en/blog/comparisons/korea-f1d-workation-visa-do-you-need-it-2026",
           "linkLabel": "Korea F-1-D Visa: Do You Really Need It?"
         },
         {
           "id": "visa-decision-longterm",
-          "label": "Apply for your long-term visa (F-1-D, D-10, or H-1)",
-          "description": "Long-term visas require application at your nearest Korean embassy or consulate before departure. F-1-D requires ₩88M+ annual income proof (2× GNI per capita — verify current threshold with your embassy). D-10 requires job seeker eligibility. Apply 2–4 weeks before planned departure.",
+          "label": "Check your long-stay visa requirements (F-1-D, D-10 or H-1)",
+          "description": "Check eligibility, documents and processing times with the Korean embassy or consulate serving your place of residence.",
           "category": "document",
           "required": true,
-          "visaTier": ["long-term"],
+          "visaTier": [
+            "long-term"
+          ],
           "tips": [
-            "F-1-D applicants: do not book non-refundable flights until your visa clears. Processing takes 2–4 weeks.",
-            "D-10 (job seeker) requires a degree from a top-tier university or 1 year of work experience."
+            "The F-1-D starts at one year and can be extended to three years total. The income requirement depends on your age, where you’ll stay and whether family is coming with you."
           ],
           "link": "/en/blog/guides/korea-f1d-workation-visa-2026",
-          "linkLabel": "Korea F-1-D Workation: 2-Year Visa Guide"
+          "linkLabel": "Korea F-1-D Workation Visa Guide"
         },
         {
           "id": "visa-decision-resident",
@@ -53,19 +52,34 @@
         },
         {
           "id": "k-eta-check",
-          "label": "Check K-ETA requirement (visa-free travelers)",
-          "description": "K-ETA may be required for B-2 visa-free travelers from certain countries. Check the current eligible country list before departure.",
+          "label": "Check whether you need K-ETA",
+          "description": "If you’re entering without a visa, check whether your passport requires K-ETA before you travel.",
           "category": "document",
-          "required": false,
-          "visaTier": ["tourist"],
-          "link": "https://www.k-eta.go.kr/",
-          "linkLabel": "K-ETA Official Site",
-          "tips": [
-            "US, UK, Canada, Australia, Japan, and EU nationals are exempt from K-ETA until Dec 31, 2026 (mofa.go.kr). This exemption is reviewed annually."
+          "required": true,
+          "visaTier": [
+            "tourist"
           ],
-          "warnings": [
-            "Requirements change — verify on the official K-ETA site before every trip, not just once."
+          "link": "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884",
+          "linkLabel": "Official K-ETA exemption notice",
+          "tips": [
+            "The temporary exemption for passports already covered runs through December 31, 2027 (Korea time)."
           ]
+        },
+        {
+          "id": "e-arrival-card",
+          "label": "Check whether you need an e-Arrival Card",
+          "description": "Entering on a visa for the first time or using a K-ETA exemption? Check the official guide. You don’t need to file if you’re entering on a valid K-ETA or hold a valid Korean Residence Card.",
+          "category": "document",
+          "required": true,
+          "visaTier": [
+            "tourist",
+            "long-term"
+          ],
+          "tips": [
+            "If required, submit for free on your arrival day or either of the previous two calendar days (Korea time), before passing immigration."
+          ],
+          "link": "https://e-arrivalcard.go.kr/portal/guide/eacTargetGuide.do?locale=EN",
+          "linkLabel": "Official e-Arrival Card eligibility guide"
         },
         {
           "id": "download-apps-tourist",

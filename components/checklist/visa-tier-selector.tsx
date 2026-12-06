@@ -17,8 +17,8 @@ interface TierCardContent {
 const TIER_CONTENT: Record<string, Record<VisaTier, TierCardContent>> = {
   korea: {
     tourist: {
-      visaNames: 'B-1, B-2, visa-free (90 days)',
-      description: 'No paperwork needed',
+      visaNames: '',
+      description: '',
       estimatedTime: '~2 days',
     },
     'long-term': {
@@ -127,6 +127,7 @@ export function VisaTierSelector({
         {TIERS.map((tier) => {
           const isSelected = selectedTier === tier;
           const card = content[tier];
+          const isKoreaTourist = country === 'korea' && tier === 'tourist';
           return (
             <button
               key={tier}
@@ -147,8 +148,8 @@ export function VisaTierSelector({
                   </span>
                 )}
               </div>
-              <span className="mb-1 text-xs text-muted-foreground">{card.description}</span>
-              <span className="text-xs text-foreground/70">{card.visaNames}</span>
+              <span className="mb-1 text-xs text-muted-foreground">{isKoreaTourist ? t('koreaTouristDescription') : card.description}</span>
+              <span className="text-xs text-foreground/70">{isKoreaTourist ? t('koreaTouristVisaNames') : card.visaNames}</span>
               <span className="mt-2 flex items-center gap-1 text-xs text-muted-foreground">
                 <Clock className="h-4 w-4" />
                 Est. completion: {card.estimatedTime}
